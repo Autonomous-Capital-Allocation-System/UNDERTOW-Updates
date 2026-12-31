@@ -1,5 +1,10 @@
 # UNDERTOW changelog
 
+## 1.0.1 (2026-12-31)
+- Trial: the 1.5 second mute now comes first after 10 seconds, then every 22.5 seconds, also in bounces. Exporting the Lane as MIDI needs a license.
+- Licensed UNDERTOW and UNDERTOW FX sound and work exactly as in 1.0.0. Projects and presets open as before.
+- The installers now include the third-party notices. User guide updated (attached).
+
 ## 1.0.0
 The first full release: a new interface, a rhythm layer you draw, and an effect version included.
 - **New look, one layout.** MAIN has a big vortex with Reese on one side and Pulse on the other, and The Lane below. MAIN, REESE and PULSE are at the top of every page. New storm ring logo and four skins.
